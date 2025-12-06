@@ -1,0 +1,133 @@
+/* Modern Black & White Home Design */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    background: #ffffff;
+}
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif;
+    background: #ffffff;
+    color: #000000;
+    min-height: 100vh;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 3rem 2rem;
+}
+.header {
+    text-align: center;
+    padding: 4rem 0 3rem;
+    border-bottom: 1px solid #e0e0e0;
+}
+.header h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: #000000;
+    margin-bottom: 0.5rem;
+    letter-spacing: -2px;
+}
+.header p {
+    font-size: 1.1rem;
+    color: #666666;
+    font-weight: 400;
+}
+.content {
+    padding: 3rem 0;
+}
+.welcome-text {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+.welcome-text h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #000000;
+    margin-bottom: 0.5rem;
+    letter-spacing: -1px;
+}
+.welcome-text p {
+    font-size: 1rem;
+    color: #666666;
+}
+.info-box {
+    background: #000000;
+    color: #ffffff;
+    padding: 1.5rem;
+    margin-bottom: 3rem;
+    text-align: center;
+}
+.info-box p {
+    margin: 0;
+    font-size: 0.95rem;
+}
+.info-box strong {
+    font-weight: 700;
+}
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+.menu-item {
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    padding: 2.5rem 2rem;
+    text-decoration: none;
+    color: #000000;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.menu-item:hover {
+    background: #000000;
+    color: #ffffff;
+    border-color: #000000;
+}
+.menu-item:hover .icon {
+    color: #ffffff;
+}
+.icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    color: #000000;
+}
+.menu-item h3 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+.menu-item p {
+    font-size: 0.9rem;
+    color: inherit;
+}
+.footer {
+    text-align: center;
+    padding: 2rem 0;
+    border-top: 1px solid #e0e0e0;
+    margin-top: 3rem;
+}
+.footer p {
+    font-size: 0.85rem;
+    color: #666666;
+}
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        padding: 2rem 1rem;
+    }
+    .header h1 {
+        font-size: 2.5rem;
+    }
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+}

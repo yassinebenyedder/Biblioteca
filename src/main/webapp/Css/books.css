@@ -1,0 +1,166 @@
+/* Modern Black & White Books Design */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    background: #ffffff;
+}
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif;
+    background: #ffffff;
+    color: #000000;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+.books-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 3rem 2rem;
+}
+.books-header {
+    text-align: center;
+    margin-bottom: 3rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid #e0e0e0;
+}
+.books-header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #000000;
+    margin-bottom: 0.5rem;
+    letter-spacing: -1px;
+}
+.books-header p {
+    font-size: 1rem;
+    color: #666666;
+}
+.search-bar {
+    margin-bottom: 3rem;
+}
+.search-bar input {
+    width: 100%;
+    max-width: 500px;
+    padding: 1rem;
+    border: 1px solid #e0e0e0;
+    background: #ffffff;
+    font-size: 1rem;
+    color: #000000;
+    font-family: inherit;
+}
+.search-bar input:focus {
+    outline: none;
+    border-color: #000000;
+}
+.search-bar input::placeholder {
+    color: #999999;
+}
+.books-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+.book-card {
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+}
+.book-card:hover {
+    background: #000000;
+    color: #ffffff;
+    border-color: #000000;
+}
+.book-card:hover .book-title,
+.book-card:hover .book-author,
+.book-card:hover .book-isbn {
+    color: #ffffff;
+}
+.book-card:hover .book-author {
+    color: #cccccc;
+}
+.book-card:hover .book-isbn {
+    color: #999999;
+}
+.book-icon {
+    font-size: 3rem;
+    margin-bottom: 1.5rem;
+}
+.book-title {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #000000;
+    margin-bottom: 0.5rem;
+    letter-spacing: -0.5px;
+}
+.book-author {
+    font-size: 0.95rem;
+    color: #666666;
+    margin-bottom: 1rem;
+}
+.book-isbn {
+    font-size: 0.85rem;
+    color: #999999;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-top: auto;
+}
+.no-books {
+    text-align: center;
+    padding: 4rem 2rem;
+}
+.no-books h2 {
+    font-size: 1.5rem;
+    color: #000000;
+    margin-bottom: 1rem;
+}
+.no-books p {
+    color: #666666;
+}
+/* Table View (Alternative) */
+.books-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 2rem;
+}
+.books-table thead {
+    background: #000000;
+    color: #ffffff;
+}
+.books-table th {
+    padding: 1rem;
+    text-align: left;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+.books-table td {
+    padding: 1rem;
+    border-bottom: 1px solid #e0e0e0;
+}
+.books-table tbody tr:hover {
+    background: #f5f5f5;
+}
+/* Responsive Design */
+@media (max-width: 768px) {
+    .books-container {
+        padding: 2rem 1rem;
+    }
+    .books-header h1 {
+        font-size: 2rem;
+    }
+    .books-grid {
+        grid-template-columns: 1fr;
+    }
+    .books-table {
+        font-size: 0.85rem;
+    }
+    .books-table th,
+    .books-table td {
+        padding: 0.75rem 0.5rem;
+    }
+}
